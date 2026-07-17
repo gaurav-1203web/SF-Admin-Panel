@@ -1,0 +1,36 @@
+body{
+  font-family: 'outfit' !important;
+  background: #E8F0FE !important;
+}
+.MuiBadge-badge {background-color: blue !important;}
+
+.ReactCollapse--collapse {transition: height 300ms ease-in-out;}
+
+.btn{
+    padding: 8px 20px !important;
+    color: white !important;
+    font-weight: 500 !important;
+    
+}
+.btn-blue {
+  background-color: royalblue !important;
+  color: #fff !important;
+  text-transform: capitalize !important;
+  padding: 8px 20px !important;
+}
+.btn-blue:hover {
+  background-color: rgb(97, 129, 226) !important;
+}
+.btn-sm{padding: 6px 20px !important; font-size: 13px;}
+
+
+::-webkit-scrollbar{
+  width: 10px !important;
+  height: 10px !important;
+}
+::-webkit-scrollbar-thumb{
+  background: #28519F;
+}
+#had{
+  background-color: rgb(212, 242, 252);
+}
